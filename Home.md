@@ -1,3 +1,3 @@
 ## Event-based data model
-* [Meeting](Event-based-data-model:-meeting)
+* [Meeting](Meeting-model)
 * [Graduate research](Graduate-research-model)
