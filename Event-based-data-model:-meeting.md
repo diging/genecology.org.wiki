@@ -1,0 +1,1 @@
+![](images/cidoc-crm-egg-meeting.png)
